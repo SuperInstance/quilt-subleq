@@ -12,6 +12,7 @@ use quilt_subleq::block::{BlockRef, Encoding};
 use quilt_subleq::scaling::ScalingContext;
 use std::collections::HashMap;
 
+#[allow(dead_code)]
 struct Node {
     name: String,
     tape: Vec<i64>,
@@ -30,6 +31,7 @@ impl Node {
     }
 
     /// A scaling call: an instruction that resolves to memory / cell / port.
+    #[allow(dead_code)]
     fn scaling_subleq(
         &mut self,
         a: &BlockRef,

@@ -2,8 +2,14 @@
 name = "quilt-subleq"
 version = "0.1.0"
 edition = "2021"
-description = "Quilt on Subleq, and Subleq on Quilt. Distribution of reality."
+description = "Quilt on Subleq, and Subleq on Quilt: one-instruction-set computer meets cellular runtime. Every Quilt opcode compiles to a Subleq program; Subleq operands become typed pointers into block space."
 license = "MIT"
+authors = ["SuperInstance"]
+repository = "https://github.com/SuperInstance/quilt-subleq"
+documentation = "https://docs.rs/quilt-subleq"
+readme = "README.md"
+keywords = ["subleq", "quilt", "cellular", "one-instruction", "vm"]
+categories = ["emulators", "simulation"]
 
 [lib]
 name = "quilt_subleq"

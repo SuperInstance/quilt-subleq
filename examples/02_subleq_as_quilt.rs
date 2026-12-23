@@ -4,7 +4,7 @@
 //! pointers (BlockRef). The scaling function resolves them to memory cells,
 //! Quilt cells, or remote ports — uniformly.
 
-use quilt_subleq::block::{BlockRef, Encoding};
+use quilt_subleq::block::BlockRef;
 use quilt_subleq::scaling::{ScalingContext, subleq};
 
 fn main() {

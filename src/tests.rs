@@ -19,8 +19,6 @@ fn run_on_shared_tape(prog: Vec<i64>, mut tape: Vec<i64>) -> Vec<i64> {
 }
 
 /// End-to-end tests for the Quilt-Subleq substrate.
-use super::*;
-use quilt_as_subleq::*;
 
 /// Helper: pre-place values for canonical programs.
 fn pre_place(addr: usize, value: i64, tape: &mut Vec<i64>) {
@@ -106,7 +104,7 @@ fn scaling_function_resolves_port() {
         sig: "node-7".into(),
         encoding: block::Encoding::Raw,
     };
-    let mut b = ctx.resolve(&r).unwrap();
+    let b = ctx.resolve(&r).unwrap();
     assert_eq!(b.read().unwrap(), 100);
 }
 

@@ -5,7 +5,7 @@
 //! current value or write to it. The "remote" is a fetch (or push) —
 //! locally cached as a buffer.
 
-use crate::block::{Block, BlockRef, PortBlock};
+use crate::block::{BlockRef, PortBlock};
 
 /// A port is identified by (url, signature, encoding).
 /// The url points to the remote quilt. The signature is the cell id
